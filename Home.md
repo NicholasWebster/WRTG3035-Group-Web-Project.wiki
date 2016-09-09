@@ -1,4 +1,5 @@
-#WRTG-3035 Technical Communication and Design - Group Project - Web Site for local company.
+#WRTG-3035
+##Technical Communication and Design - Group Project - Web Site for local company.
 
 ##Team Skills and Abilities:
 * **Adam**: some HTML and coding skills, communication skills.
