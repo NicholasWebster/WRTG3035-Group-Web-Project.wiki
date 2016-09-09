@@ -1,10 +1,10 @@
 #WRTG-3035 - Web Group Project
 
 ##Team Skills and Abilities:
-* **Adam**: some HTML and coding skills, communication skills.
-* **Bryce**: some coding experience in HTML/CSS.
-* **Jim:** coding experience is primarily in C++, Java, and Python, but some experience in HTML/CSS. Experience in photoshop and illustrator.
-* **Nick**: team lead, experience with: ASP.NET MVC Framework, C#, HTML, CSS, JavaScript, Visual Studio 2015, Photoshop, Illustrator, and Basic Video Editing.
+* **Adam Tammariello**: some HTML and coding skills, communication skills.
+* **Bryce Wilson**: some coding experience in HTML/CSS.
+* **Jim Jenkins:** coding experience is primarily in C++, Java, and Python, but some experience in HTML/CSS. Experience in photoshop and illustrator.
+* **Nicholas Webster**: team lead, experience with: ASP.NET MVC Framework, C#, HTML, CSS, JavaScript, Visual Studio 2015, Photoshop, Illustrator, and Basic Video Editing.
 
 ##What:
 We are going to pitch an improved version of a website for a local Boulder company. Our main candidate for this is Game Force Boulder (www.gameforceboulder.com) which has a very basic website.
