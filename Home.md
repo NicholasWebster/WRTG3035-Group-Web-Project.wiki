@@ -10,15 +10,15 @@
 We are going to pitch an improved version of a website for a local Boulder company. Our main candidate for this is Game Force Boulder (www.gameforceboulder.com) which has a very basic website.
 
 ##How:
-For creating the website we will follow these steps:
-1.	Create mockups to figure out what we want to accomplish and to give the client options to choose from
-2.	Get content feedback from client for what they want included in their site
-3.	Create HTML/CSS skeleton once we know where things are going to placed on the page
-4.	Create/acquire high quality images for the website 
-5.	Rework CSS to integrate images into the website
-6.	Get content to dynamically display on the page
-7.	Connect content to database
-8.	Get backend working for client use
+1. For creating the website we will follow these steps:
+2. Create mockups to figure out what we want to accomplish and to give the client options to choose from
+3. Get content feedback from client for what they want included in their site
+4. Create HTML/CSS skeleton once we know where things are going to placed on the page
+5. Create/acquire high quality images for the website 
+6. Rework CSS to integrate images into the website
+7. Get content to dynamically display on the page
+8. Connect content to database
+9. Get backend working for client use
 
 
 ##Why:
